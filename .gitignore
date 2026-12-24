@@ -1,0 +1,19 @@
+# Java / Maven
+**/target/
+**/build/
+
+# Uploaded documents
+backend/uploads/
+
+# Secrets
+.env
+.env.*
+application-local.properties
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

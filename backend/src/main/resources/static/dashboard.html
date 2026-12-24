@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DocFlow - Dashboard</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+    <h1>DocFlow</h1>
+    <p>Document Verification and Approval System</p>
+
+    <button type="button" id="logoutButton">
+        Logout
+    </button>
+    </header>
+
+    <main class="dashboard">
+
+        <!-- Welcome Section -->
+        <div class="welcome-section">
+            <h2>Welcome to DocFlow!</h2>
+            <p>Manage your documents and track their verification status.</p>
+        </div>
+
+        <!-- Statistics Section -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Documents</h3>
+                <p id="totalDocuments">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingDocuments">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Approved</h3>
+                <p id="approvedDocuments">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Rejected</h3>
+                <p id="rejectedDocuments">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Correction Required</h3>
+                <p id="correctionDocuments">0</p>
+            </div>
+
+        </section>
+
+        <!-- Document Upload Section -->
+        <section class="upload-section">
+
+            <h2>Upload a Document</h2>
+            <p>Select a document and submit it for verification.</p>
+
+            <form id="uploadForm" enctype="multipart/form-data">
+
+                <label for="uploadEmail">Your Registered Email</label>
+                <input
+                    type="email"
+                    id="uploadEmail"
+                    placeholder="Enter your registered email"
+                    required
+                >
+
+                <label for="documentTitle">Document Title</label>
+                <input
+                    type="text"
+                    id="documentTitle"
+                    placeholder="Enter document title"
+                    required
+                >
+
+                <label for="documentCategory">Document Category</label>
+                <select id="documentCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Education">Education</option>
+                    <option value="Identity">Identity</option>
+                    <option value="Address Proof">Address Proof</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="documentFile">Select Document (PDF, JPG, PNG)</label>
+                <input
+                    type="file"
+                    id="documentFile"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    required
+                >
+
+                <button type="submit" class="submit-btn" id="uploadButton">
+                    Upload Document
+                </button>
+
+            </form>
+
+            <p id="uploadMessage" role="status"></p>
+
+        </section>
+
+        <!-- My Documents Section -->
+        <section class="documents-section">
+
+            <h2>My Documents</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Submission Date</th>
+                        <th>Status</th>
+                        <th>Reviewer Remarks</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="documentTable">
+                    <tr>
+                        <td colspan="6">No documents uploaded yet.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 DocFlow | Document Verification System</p>
+    </footer>
+
+    <script src="/script.js"></script>
+
+</body>
+</html>

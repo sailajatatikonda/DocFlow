@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocFlow - Reviewer Dashboard</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>DocFlow</h1>
+        <p>Reviewer Dashboard - Document Verification</p>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="welcome-section">
+            <h2>Welcome, Reviewer!</h2>
+            <p>Review submitted documents and update their verification status.</p>
+        </section>
+
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Documents</h3>
+                <p id="reviewTotal">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="reviewPending">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Approved</h3>
+                <p id="reviewApproved">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Rejected</h3>
+                <p id="reviewRejected">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Correction Required</h3>
+                <p id="reviewCorrection">0</p>
+            </div>
+
+        </section>
+
+        <section class="documents-section">
+
+            <h2>Submitted Documents</h2>
+            <p>Review the documents submitted by users.</p>
+
+            <p id="reviewMessage" role="status"></p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>File Name</th>
+                        <th>Status</th>
+                        <th>Reviewer Remarks</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="reviewDocumentTable">
+                    <tr>
+                        <td colspan="7">Loading documents...</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 DocFlow | Reviewer Dashboard</p>
+    </footer>
+
+    <script src="/reviewer.js"></script>
+
+</body>
+</html>
